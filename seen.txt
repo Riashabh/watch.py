@@ -86,6 +86,8 @@ https://apply.careers.microsoft.com/careers/job/1970393557043616
 https://apply.careers.microsoft.com/careers/job/1970393557045516
 https://apply.careers.microsoft.com/careers/job/1970393557047485
 https://apply.careers.microsoft.com/careers/job/1970393557050055
+https://apply.starbucks.com/careers/job/481080862786
+https://apply.starbucks.com/careers/job/481080964830
 https://apply.starbucks.com/careers/job/481081645455
 https://apply.starbucks.com/careers/job/481081792920
 https://apply.workable.com/ace-it-careers-1/j/2EC201994A/
@@ -3787,6 +3789,8 @@ key:spruce|full stack software engineer new grad remote
 key:sri international|research engineer i ii embedded development engineer
 key:st onge|associate ai developer
 key:starbridge|software engineer federal
+key:starbucks|barista store 05961 los alamitos st cloud
+key:starbucks|barista store 27891 us 192 old canoe creek st cloud
 key:starbucks|barista store 61393 crossroads st cloud
 key:starbucks|barista store 68269 us 192 murcott st cloud
 key:state street|junior software engineer
