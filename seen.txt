@@ -71,6 +71,7 @@ https://app.dover.io/apply/job/f595d9f1-2470-4c80-b0b8-c1eb053fc620/
 https://apply.careers.microsoft.com/careers/job/1970393556923390
 https://apply.careers.microsoft.com/careers/job/1970393556933151
 https://apply.careers.microsoft.com/careers/job/1970393556953139
+https://apply.careers.microsoft.com/careers/job/1970393556972217
 https://apply.careers.microsoft.com/careers/job/1970393556985571
 https://apply.careers.microsoft.com/careers/job/1970393556999878
 https://apply.careers.microsoft.com/careers/job/1970393557004814
@@ -121,6 +122,7 @@ https://apply.workable.com/gramian/j/D88E19B47A/
 https://apply.workable.com/hirehawk/j/E300AE4F78/
 https://apply.workable.com/j-mack/j/998B336AFB/
 https://apply.workable.com/katmai/j/312A07C272/
+https://apply.workable.com/monarch-quantum/j/A4277C493D/
 https://apply.workable.com/multimediallc/j/24DBCDDF27/
 https://apply.workable.com/oceancomm/j/912979C2F0/
 https://apply.workable.com/practicetek/j/4BF8AB81FC/
@@ -209,6 +211,7 @@ https://bcbst.wd1.myworkdayjobs.com/en-US/external/job/USA-TN-Chattanooga-Remote
 https://bcbst.wd1.myworkdayjobs.com/en-US/external/job/USA-TN-Chattanooga-Remote/Software-Engineer_R-51496
 https://bcbst.wd1.myworkdayjobs.com/en-US/external/job/USA-TN-Chattanooga-Remote/Software-Engineer_R-51957
 https://bcbst.wd1.myworkdayjobs.com/en-US/external/job/USA-TN-Chattanooga-Remote/Software-Engineer_R-51968
+https://bdx.wd1.myworkdayjobs.com/en-US/external_career_site_usa/job/USA-CA---San-Diego-Bldg-AB/Embedded-Software-Engineer_R-557269
 https://bdx.wd1.myworkdayjobs.com/en-US/external_career_site_usa/job/USA-MD---Sparks---7-Loveton-Circle/Software-Engineer-I_R-557002-1
 https://belaytechnologies.applytojob.com/apply/4lkLJGBmX3/Junior-Software-Engineer
 https://belaytechnologies.applytojob.com/apply/76QjtZr4v3/Junior-Software-Engineer
@@ -306,6 +309,8 @@ https://boards.greenhouse.io/spacex/jobs/8958880002?gh_jid=8958880002
 https://boards.greenhouse.io/spacex/jobs/8960569002?gh_jid=8960569002
 https://boards.greenhouse.io/spacex/jobs/8966030002?gh_jid=8966030002
 https://boards.greenhouse.io/spacex/jobs/8967666002?gh_jid=8967666002
+https://boards.greenhouse.io/spacex/jobs/8969912002?gh_jid=8969912002
+https://boards.greenhouse.io/spacex/jobs/8970010002?gh_jid=8970010002
 https://bodyspec.applytojob.com/apply/YsrsS9yEg7/Junior-Developer
 https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Albuquerque-NM/Associate-Software-Engineer_JR2026528420-1
 https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Berkeley-MO/Associate-Flight-Test-Data-Processing-Software-Engineer_JR2026524420-1
@@ -328,6 +333,7 @@ https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Maryland-H
 https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Maryland-Heights-MO/Entry-Level-Software-Engineer_JR2026526418-1
 https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Maryland-Heights-MO/Entry-Level-Software-Engineer_JR2026527992-1
 https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Richardson-TX/Entry-Level-Software-Engineer-Developer_JR2026523382-1
+https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Saint-Charles-MO/Real-Time-Software-Engineer--Associate-or-Experienced-_JR2026530971-1
 https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Saint-Charles-MO/Software-Engineer-Developer--Phantom-Works-Weapons--Associate-or-Experienced-_JR2026517300-1
 https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---San-Diego-CA/Software-Application-Tester_JR2026524037-1
 https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Seal-Beach-CA/Software-Engineer--Associate-or-Experienced-_JR2026520956-1
@@ -356,6 +362,7 @@ https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Marylan
 https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Maryland-Heights-MO/Entry-Level-Software-Engineer_JR2026526418
 https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Maryland-Heights-MO/Entry-Level-Software-Engineer_JR2026527992
 https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Richardson-TX/Entry-Level-Software-Engineer-Developer_JR2026523382
+https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Saint-Charles-MO/Real-Time-Software-Engineer--Associate-or-Experienced-_JR2026530971
 https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Saint-Charles-MO/Software-Engineer-Developer--Phantom-Works-Weapons--Associate-or-Experienced-_JR2026517300
 https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Seal-Beach-CA/Software-Engineer--Associate-or-Experienced-_JR2026520956
 https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Seal-Beach-CA/Software-Engineer--Associate-or-Experienced-_JR2026530927
@@ -458,6 +465,7 @@ https://careers-garmin.icims.com/jobs/21288/job
 https://careers-garmin.icims.com/jobs/21486/job
 https://careers-garmin.icims.com/jobs/22181/job
 https://careers-garmin.icims.com/jobs/22218/job
+https://careers-garmin.icims.com/jobs/23237/job
 https://careers-gdms.icims.com/jobs/75056/embedded-software-engineer-%e2%80%93-entry-level/job
 https://careers-gdms.icims.com/jobs/75161/embedded-software-engineer-%e2%80%93-entry-level/job
 https://careers-gdms.icims.com/jobs/75210/software-systems-engineer/job
@@ -470,6 +478,7 @@ https://careers-gdms.icims.com/jobs/75792/software-engineer-%e2%80%93-entry-leve
 https://careers-gdms.icims.com/jobs/75968/software-engineer-%e2%80%93-entry-level/job
 https://careers-gdms.icims.com/jobs/76784/entry-level-engineer---%28systems%2c-software%2c-electrical%2c-mechanical%2c-manufacturing%2c-other%29/job
 https://careers-gdms.icims.com/jobs/80580/platform-services-software-engineer-%e2%80%93-entry-level-sign-on-%26-referral-bonus/job
+https://careers-gdms.icims.com/jobs/84313/software-engineer-%e2%80%93-entry-level/job
 https://careers-gdms.icims.com/jobs/85960/software-engineer-%e2%80%93-junior-level-for-cross-domain-solutions/job
 https://careers-hamiltoncompany.icims.com/jobs/3505/software-test-engineer/job
 https://careers-hamiltoncompany.icims.com/jobs/3506/software-test-engineer/job
@@ -527,6 +536,7 @@ https://careers-reisystems.icims.com/jobs/3514/associate-devops-engineer/job
 https://careers-ringpower.icims.com/jobs/15533/.net-developer/job
 https://careers-riversideresearch.icims.com/jobs/4454/jr-software-engineer/job
 https://careers-riversideresearch.icims.com/jobs/4456/jr-software-engineer/job
+https://careers-riversideresearch.icims.com/jobs/4727/jr-software-engineer/job
 https://careers-sig.icims.com/jobs/11321/quantitative-strategy-developer---new-grad/job
 https://careers-simventions.icims.com/jobs/1618/jr-to-mid-software-developer/job
 https://careers-softtechconsulting.icims.com/jobs/3448/pega-developer/job
@@ -1776,6 +1786,7 @@ https://palomarproducts.applytojob.com/apply/aTfSEvOBcy/Software-Engineer-onsite
 https://parexel.wd1.myworkdayjobs.com/en-US/parexel_external_careers/job/United-States---Pennsylvania---Client-Onsite/Scientist-II---Laboratory-Informatics---VBA-Developer---FSP_R0000046423
 https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---MD-Aberdeen/Software-Engineer---Secret-required_R184134
 https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---MD-Aberdeen/Software-Engineer---TS-SCI-required_R182628
+https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---MD-Field-Location/Software-Developer_R189210
 https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---Remote-Any-Location/Associate-Software-Engineer_R188926-1
 https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---VA-Chantilly/DevOps-Engineer_R188937
 https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer---Android_R0138333
@@ -1908,6 +1919,7 @@ https://sonos.wd1.myworkdayjobs.com/en-US/sonos/job/Boston-MA/Junior-Software-De
 https://sonos.wd1.myworkdayjobs.com/en-US/sonos/job/Boston-MA/Software-Development-Engineer--Cloud_R2820
 https://sonos.wd1.myworkdayjobs.com/en-US/sonos/job/Boston-MA/Software-Engineer_R2853
 https://spacedynamicslaboratory.applytojob.com/apply/17AuKTkHt6/Embedded-Software-Engineer
+https://spacedynamicslaboratory.applytojob.com/apply/lyGLfHnIwb/Software-Engineer
 https://starfish.wd501.myworkdayjobs.com/en-US/careers/job/Huntsville-AL/Entry-Level-Modeling---Simulation-Software-Engineer_R2206-1
 https://starfish.wd501.myworkdayjobs.com/en-US/careers/job/Huntsville-AL/Entry-Level-Software-Engineer_R2232
 https://starfish.wd501.myworkdayjobs.com/en-US/careers/job/Huntsville-AL/Junior-Modeling-and-Simulation--M-S--Software-Developer_R2086
@@ -2235,6 +2247,7 @@ https://www.amazon.jobs/jobs/10614370/apply
 https://www.amazon.jobs/jobs/10617048/apply
 https://www.amazon.jobs/jobs/10618320/apply
 https://www.amazon.jobs/jobs/10618399/apply
+https://www.amazon.jobs/jobs/10618952/apply
 https://www.asm.com/open-vacancies/?gh_jid=4876722101
 https://www.asm.com/open-vacancies/?gh_jid=4948195101
 https://www.asm.com/open-vacancies/?gh_jid=5019821101
@@ -2254,6 +2267,7 @@ https://www.esri.com/careers/5262837007?gh_jid=5262837007
 https://www.esri.com/careers/5269847007?gh_jid=5269847007
 https://www.esri.com/careers/5270046007?gh_jid=5270046007
 https://www.esri.com/careers/5291317007?gh_jid=5291317007
+https://www.esri.com/careers/5312170007?gh_jid=5312170007
 https://www.google.com/about/careers/applications/jobs/results/109116638069957318
 https://www.google.com/about/careers/applications/jobs/results/123087196289671878
 https://www.google.com/about/careers/applications/jobs/results/84680705375642310
@@ -2269,6 +2283,7 @@ https://www.jamf.com/about/careers/jobs/?gh_jid=6253670004&gh_jid=6253670004
 https://www.jamf.com/about/careers/jobs/?gh_jid=6254227004&gh_jid=6254227004
 https://www.janestreet.com/join-jane-street/position/8594541002
 https://www.klaviyo.com/careers/jobs/7792539003?gh_jid=7792539003
+https://www.metacareers.com/jobs/1515325607094247
 https://www.metacareers.com/jobs/1613643980303295
 https://www.metacareers.com/jobs/2542490782884946
 https://www.octant.bio/jobs?gh_jid=6277072004
@@ -2402,6 +2417,7 @@ key:amazon|front end engineer ii amazon leo
 key:amazon|front end engineer ii amplify console
 key:amazon|front end engineer ii amz10590895
 key:amazon|front end engineer ii aws agentic workspaces workspaces admin and builder cx
+key:amazon|front end engineer iii amz10563979
 key:amazon|front end engineer workforce solutions talent mobility
 key:amazon|frontend engineer ai business automation prime video
 key:amazon|frontend engineer ii ground control console
@@ -2667,6 +2683,7 @@ key:bask|junior full stack engineer merchant tools
 key:bask|software engineer early career
 key:baxter|software engineer
 key:bby app|founding software engineer
+key:becton dickinson and company|embedded software engineer
 key:becton dickinson and company|software engineer i
 key:belay technologies|junior software engineer
 key:belvedere trading|software engineer entry level 2027
@@ -2710,6 +2727,7 @@ key:boeing|entry level software engineer developer
 key:boeing|entry level software engineer developers
 key:boeing|entry level software engineer test verification
 key:boeing|mission systems ms software stores management computing sms manager
+key:boeing|real time software engineer associate or experienced
 key:boeing|software application tester
 key:boeing|software engineer associate or experienced
 key:boeing|software engineer developer phantom works weapons associate or experienced
@@ -2946,6 +2964,7 @@ key:epic retirement plan services|software engineer i
 key:equipmentshare|junior ecommerce web developer
 key:erg|power bi developer
 key:erg|power platform developer
+key:esri|c software developer i raster analysis
 key:esri|devops engineer i azure
 key:esri|software development engineer
 key:esri|software development engineer i
@@ -3025,6 +3044,7 @@ key:ge appliances|software engineering co op fall 2027
 key:ge appliances|software engineering co op spring 2027
 key:ge appliances|software engineering co op summer 2027
 key:ge vernova|ge vernova embedded software engineer
+key:gelber group|associate software engineer software engineer trading integrations team
 key:gelber group|associate software engineer trading integrations team
 key:general dynamics mission systems|embedded software engineer entry level
 key:general dynamics mission systems|entry level engineer systems software electrical mechanical manufacturing other
@@ -3358,6 +3378,7 @@ key:mercury|software engineer product
 key:metaphase consulting|junior servicenow developer
 key:meta|software engineer machine learning
 key:meta|software engineer product
+key:meta|software engineer systems
 key:metron|associate software engineer
 key:metron|software development engineer in test sdet
 key:meyer distributing|junior full stack developer
@@ -3389,6 +3410,7 @@ key:minitab|entry level inside sales representative software sales
 key:miter|software engineer new grad
 key:modern intelligence|junior software engineer
 key:monarch investment and management group|junior applications developer
+key:monarch quantum|robotics software engineer
 key:moog|associate software engineer
 key:morgan stanley|consultant conversion developer associate
 key:morgan stanley|fixed income division associate public finance quantitative developer strategist new york
@@ -3564,6 +3586,7 @@ key:parexel|scientist ii laboratory informatics vba developer fsp
 key:pariveda|entry level software engineer
 key:parsons|associate software engineer
 key:parsons|devops engineer
+key:parsons|software developer
 key:parsons|software engineer secret required
 key:parsons|software engineer ts sci required
 key:path robotics|software engineer c
@@ -3855,6 +3878,7 @@ key:sopra steria i2s|software architect java m w d
 key:sopra steria i2s|software entwickler cloud native public sector m w d
 key:soundexchange|software engineer new business new tech
 key:space dynamics laboratory|embedded software engineer
+key:space dynamics laboratory|software engineer
 key:spacex|aerospace software engineer starfall
 key:spacex|ai software engineer vehicle engineering
 key:spacex|application software engineer employee experience
@@ -3869,6 +3893,7 @@ key:spacex|full stack software engineer internal platforms
 key:spacex|full stack software engineer starlink
 key:spacex|gnc software engineer starship
 key:spacex|new graduate engineer aerospace software starfall
+key:spacex|rf front end module design engineer rfic engineering
 key:spacex|rf software engineer starshield
 key:spacex|site reliability engineer infrastructure virtualization compute
 key:spacex|site reliability engineer kubernetes
