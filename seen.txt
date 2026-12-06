@@ -538,6 +538,7 @@ https://careers-peraton.icims.com/jobs/178211/information-systems-security-offic
 https://careers-pnnl.icims.com/jobs/13400/job
 https://careers-powerschool.icims.com/jobs/53084/associate-software-engineer---ic1-%28sofeng---software-engineering%29/job
 https://careers-powerschool.icims.com/jobs/53084/associate-software-engineer/job
+https://careers-powerschool.icims.com/jobs/53182/associate-software-engineer---ic1-%28sofeng---software-engineering%29/job
 https://careers-powerschool.icims.com/jobs/53182/associate-software-engineer/job
 https://careers-primeinc.icims.com/jobs/5263/junior-rpgle-developer/job
 https://careers-promega.icims.com/jobs/4373/job
@@ -772,6 +773,7 @@ https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-VA-Herndon
 https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-VA-McLean/Applications-Developer---TS-SCI-with-Polygraph_RQ233565
 https://gdit.wd5.myworkdayjobs.com/en-US/gdit_empl_ref/job/USA-LA-Home-Office-LAHOME/UiPath-Robotic-Process-Automation-Developer_RQ232614-1
 https://gdit.wd5.myworkdayjobs.com/en-US/gdit_empl_ref/job/USA-VA-Herndon/Full-Stack-Software-Developer--TS-SCI-with-Polygraph_RQ229655-1
+https://gdit.wd5.myworkdayjobs.com/en-US/gdit_empl_ref/job/USA-VA-McLean/Applications-Developer---TS-SCI-with-Polygraph_RQ233565-2
 https://geaerospace.wd5.myworkdayjobs.com/en-US/ge_externalsite/job/Bohemia/GE-Aviation-Associate-Embedded-Systems-Engineer--Bohemia--NY-_R5043781-1
 https://generalmotors.wd5.myworkdayjobs.com/en-US/careers_gm/job/Austin-Texas-United-States-of-America/Data-Engineer---Data-Software-Engineering-and-Cloud-Platforms--Early-Career_JR-202620428
 https://generalmotors.wd5.myworkdayjobs.com/en-US/careers_gm/job/Austin-Texas-United-States-of-America/Software-Engineer--Data-Software-Engineering-and-Cloud-Platforms--Early-Careers_JR-202620418
@@ -968,6 +970,7 @@ https://internal-vtgdefense.icims.com/jobs/9663/associate-software-engineer/job
 https://internal-vtgdefense.icims.com/jobs/9712/associate-devops-engineer/job
 https://intuitive.wd1.myworkdayjobs.com/en-US/irtc_careers/job/Huntsville-AL/Entry-Level-Software-Engineer_2627-168
 https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Platform-Developer-I--Business-Applications_R11317-1
+https://invesco.wd1.myworkdayjobs.com/en-US/ivz/job/Downers-Grove-Illinois/Associate-Quant-Developer-Fixed-Income--Downer-Grove--IL-_R-15991
 https://invesco.wd1.myworkdayjobs.com/en-US/ivz/job/Downers-Grove-Illinois/ETF-Quantitative-Developer_R-14868-2
 https://iqvia.wd1.myworkdayjobs.com/en-US/iqvia/job/Atlanta-GA/MedTech-Field-Service-Software-Tech-Entry-level---Eastern-Time-Zone_R1568794
 https://iqvia.wd1.myworkdayjobs.com/en-US/iqvia/job/Batesville-Indiana-United-States/MedTech-Field-Service-Software-Tech-Entry-level---Batesville--IN_R1572568
@@ -3325,6 +3328,7 @@ key:intuitive|full stack software engineer
 key:intuitive|service software developer
 key:intuitive|software engineer
 key:invenergy|platform developer i business applications
+key:invesco|associate quant developer fixed income downer grove il
 key:invesco|etf quantitative developer
 key:ipipeline|java software developer entry level
 key:ipipeline|software development engineer emerging professionals jan 2027
