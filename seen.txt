@@ -90,7 +90,9 @@ https://apply.careers.microsoft.com/careers/job/1970393557043616
 https://apply.careers.microsoft.com/careers/job/1970393557045516
 https://apply.careers.microsoft.com/careers/job/1970393557047485
 https://apply.careers.microsoft.com/careers/job/1970393557050055
+https://apply.careers.microsoft.com/careers/job/1970393557076223
 https://apply.careers.microsoft.com/careers/job/1970393557078459
+https://apply.careers.microsoft.com/careers/job/1970393557114219
 https://apply.careers.microsoft.com/careers/job/1970393557114914
 https://apply.starbucks.com/careers/job/481080862786
 https://apply.starbucks.com/careers/job/481080964830
@@ -148,6 +150,7 @@ https://apply.workable.com/ssci/j/B3FED12AAD/
 https://apply.workable.com/tmeic-corporation-americas/j/C4B8B72648/
 https://apply.workable.com/trexquant/j/AADE688F5F/
 https://apply.workable.com/unitedplacementgroup/j/02CCE0F8DA/
+https://apply.workable.com/unitedplacementgroup/j/4B78B681E6/
 https://apply.workable.com/unitedplacementgroup/j/9FD0C4A77F/
 https://apply.workable.com/unitedplacementgroup/j/C1CB53D2A6/
 https://apply.workable.com/xm-start/j/EA21BAA75E/
@@ -327,6 +330,7 @@ https://bodyspec.applytojob.com/apply/YsrsS9yEg7/Junior-Developer
 https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Albuquerque-NM/Associate-Software-Engineer_JR2026528420-1
 https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Berkeley-MO/Associate-Flight-Test-Data-Processing-Software-Engineer_JR2026524420-1
 https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Berkeley-MO/Entry-Level-Flight-Simulation-Software-Engineer_JR2026523155-1
+https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Berkeley-MO/Experience-Site-Reliability-Technical-Analyst_JR2026531245-1
 https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Berkeley-MO/Mission-Systems--MS--Software-Stores-Management-Computing--SMS--Manager_JR2026520964-1
 https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Chantilly-VA/Software-Engineer--Associate-or-Experienced-_JR2026525287-1
 https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Chantilly-VA/Systems-Software-Engineer--Associate-or-Experienced-_JR2026525892-1
@@ -339,6 +343,7 @@ https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---El-Segundo
 https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---El-Segundo-CA/Spacecraft-Software-Simulation---Test-Engineer---Millennium-Space-Systems_JR2026528041-1
 https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Hazelwood-MO/Associate-Software-Engineer_JR2026511462-1
 https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Hazelwood-MO/Embedded-Software-Engineer---Entry-Level_JR2026522089-1
+https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Huntsville-AL/Associate-or-Experienced-Software-Engineer-Developer_JR2026525205
 https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Kent-WA/Associate-Software-Test-Engineer--P-8-Mission-Systems-_JR2026496240-1
 https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Kent-WA/Software-Engineer--Associate-or-Experienced-_JR2026526264-2
 https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Maryland-Heights-MO/Entry-Level-Software-Engineer_JR2026526321-1
@@ -368,6 +373,7 @@ https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---El-Segu
 https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Hazelwood-MO/Associate-Software-Engineer_JR2026511462
 https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Hazelwood-MO/Embedded-Software-Engineer---Entry-Level_JR2026522089
 https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Huntsville-AL/Associate-Software-Engineer_JR2026525135-2
+https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Huntsville-AL/Associate-or-Experienced-Software-Engineer-Developer_JR2026525205-2
 https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Kent-WA/Associate-Software-Test-Engineer--P-8-Mission-Systems-_JR2026496240
 https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Kent-WA/Software-Engineer--Associate-or-Experienced-_JR2026526264-1
 https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Maryland-Heights-MO/Entry-Level-Software-Engineer_JR2026526321
@@ -457,6 +463,7 @@ https://careers-cooperhealth.icims.com/jobs/86865/reporting-and-analytics-develo
 https://careers-cotiviti.icims.com/jobs/20510/associate-quality-analyst---backend/job
 https://careers-cotiviti.icims.com/jobs/20757/associate-software-engineer/job
 https://careers-cotiviti.icims.com/jobs/21591/associate-software-engineer/job
+https://careers-cotiviti.icims.com/jobs/22412/associate-software-engineer/job
 https://careers-cpicardgroup.icims.com/jobs/11619/devops-engineer-i/job
 https://careers-daifuku-america.icims.com/jobs/22040/ilus---software-support-specialist-i/job
 https://careers-daifuku-america.icims.com/jobs/22041/ilus---software-support-specialist-i/job
@@ -496,6 +503,7 @@ https://careers-gdms.icims.com/jobs/84313/software-engineer-%e2%80%93-entry-leve
 https://careers-gdms.icims.com/jobs/85960/software-engineer-%e2%80%93-junior-level-for-cross-domain-solutions/job
 https://careers-hamiltoncompany.icims.com/jobs/3505/software-test-engineer/job
 https://careers-hamiltoncompany.icims.com/jobs/3506/software-test-engineer/job
+https://careers-heb.icims.com/jobs/254785/job
 https://careers-hyland.icims.com/jobs/14565/associate-cloud-support-analyst/job
 https://careers-i3-corps.icims.com/jobs/5102/sharepoint-administrator-developer/job
 https://careers-i3-corps.icims.com/jobs/5218/entry-level-software-engineer/job
@@ -590,6 +598,7 @@ https://careers.oracle.com/jobs/#en/sites/jobsearch/job/351580
 https://careers.qualcomm.com/careers/job/446721803210
 https://careers.qualcomm.com/careers/job/446722197774
 https://careers.qualcomm.com/careers/job/446722230518
+https://careers.qualcomm.com/careers/job/446722333246
 https://careers.qualcomm.com/careers/job/446722449905
 https://careers.roblox.com/jobs/8072244?gh_jid=8072244
 https://careers.roblox.com/jobs/8115917?gh_jid=8115917
@@ -732,15 +741,18 @@ https://earlywarning.wd5.myworkdayjobs.com/en-US/earlywarningcareers/job/Scottsd
 https://ecu.wd12.myworkdayjobs.com/en-US/everwise_careers/job/South-Bend-Indiana-46601---Corporate/Database---Applications-Developer_R-100683
 https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016807
 https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/72607
+https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/72609
 https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73527
 https://engineering-appliedmedical.icims.com/jobs/15147/job
 https://engineering-appliedmedical.icims.com/jobs/15385/job
+https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/297772
 https://ercot.wd1.myworkdayjobs.com/en-US/ercot_careers/job/Austin-TX/Grid-Applications-Developer_R2334-1
 https://essc.wd501.myworkdayjobs.com/en-US/essc_careers/job/US-CA-Culver-City/Spclst-1--Vocational_R-1000002439
 https://essc.wd501.myworkdayjobs.com/en-US/essc_careers/job/US-CA-Culver-City/Vocational-Specialist---M-F-Days---Job-Developer----Meaningful-Employment----Disability-Services_R-1000002832-1
 https://essc.wd501.myworkdayjobs.com/en-US/essc_careers/job/US-CA-Irvine/Vocational-Specialist_R-1000001345
 https://essc.wd501.myworkdayjobs.com/en-US/essc_careers/job/US-CA-Menifee/Vocational-Specialist---M-F-Days---Job-Developer----Meaningful-Employment----Disability-Services_R-1000003009
 https://etsy.wd5.myworkdayjobs.com/en-US/etsy_careers/job/Brooklyn-New-York/Software-Engineer-I--Marketplace-Makers_JR6037-1
+https://evergreenix.wd1.myworkdayjobs.com/en-US/external-careers2/job/USA_TX_Richardson/Software-Engineer-I_JR500763
 https://evertz.applytojob.com/apply/wTfwS5pJdj/Embedded-Software-Engineer-Pittsburgh
 https://expedia.wd108.myworkdayjobs.com/en-US/private/job/USA---Missouri---Springfield/Software-Developer-I_R-110635
 https://expedia.wd108.myworkdayjobs.com/en-US/private/job/Washington---Seattle-Campus/Software-Development-Engineer-II_R-108814-2
@@ -782,6 +794,7 @@ https://geaerospace.wd5.myworkdayjobs.com/en-US/ge_externalsite/job/Bohemia/GE-A
 https://generalmotors.wd5.myworkdayjobs.com/en-US/careers_gm/job/Austin-Texas-United-States-of-America/Data-Engineer---Data-Software-Engineering-and-Cloud-Platforms--Early-Career_JR-202620428
 https://generalmotors.wd5.myworkdayjobs.com/en-US/careers_gm/job/Austin-Texas-United-States-of-America/Software-Engineer--Data-Software-Engineering-and-Cloud-Platforms--Early-Careers_JR-202620418
 https://generalmotors.wd5.myworkdayjobs.com/en-US/careers_gm/job/Milford-Michigan-United-States-of-America/Software-Verification-Engineer--AV-Platform--Early-Career-_JR-202611592
+https://generalmotors.wd5.myworkdayjobs.com/en-US/careers_gm/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-Data-Collection_JR-202618529
 https://generalmotors.wd5.myworkdayjobs.com/en-US/careers_gm/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139
 https://generalmotors.wd5.myworkdayjobs.com/en-US/careers_gm/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--University-Grad-_JR-202604577
 https://genpact.wd108.myworkdayjobs.com/en-US/external_careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Developer--Enterprise-Applications-5B_JR10035469
@@ -800,6 +813,7 @@ https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-AZ-TUCSO
 https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Software-Engineer-I----Onsite-_01881518
 https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Software-Engineer-I----Onsite-_01884645
 https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Software-Engineer-I---Test_01873961
+https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Software-Engineer-I--Onsite-_01879432
 https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Software-Engineer-I_01861317-1
 https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-E01--2000-E-El-Segundo-Blvd--BLDG-E01/Embedded-Software-Security-Engineer-I_01884615
 https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-E01--2000-E-El-Segundo-Blvd--BLDG-E01/Software-Security-Engineer-I_01885443
@@ -904,6 +918,7 @@ https://hpe.wd5.myworkdayjobs.com/en-US/acjobsite/job/Cupertino-California-Unite
 https://hpe.wd5.myworkdayjobs.com/en-US/acjobsite/job/Cupertino-California-United-States-of-America/Software-Engineer-2---Wireless-Access-Point-Development_1217743
 https://hpe.wd5.myworkdayjobs.com/en-US/acjobsite/job/Dallas-Texas-United-States-of-America/Site-Reliability-Engineer-I---Sales-Operations_1203341-3
 https://hpe.wd5.myworkdayjobs.com/en-US/acjobsite/job/Ft-Collins-Colorado-United-States-of-America/HPE-Factory-Build-Process--DevID-Software-Engineer--Quality-Analysis_1215829
+https://hpe.wd5.myworkdayjobs.com/en-US/acjobsite/job/Sunnyvale-California-United-States-of-America/Cloud-Engineer-Graduate_1218395
 https://hpe.wd5.myworkdayjobs.com/en-US/acjobsite/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528
 https://hpe.wd5.myworkdayjobs.com/en-US/acjobsite/job/Sunnyvale-California-United-States-of-America/Systems---Software-Engineer-I-Graduate_1214972
 https://hpe.wd5.myworkdayjobs.com/en-US/acjobsite/job/Sunnyvale-California-United-States-of-America/Systems-Software-Engineer-I_1215821
@@ -914,6 +929,7 @@ https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Cupertino-California-Unite
 https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Dallas-Texas-United-States-of-America/Site-Reliability-Engineer-I---Sales-Operations_1203341-1
 https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Ft-Collins-Colorado-United-States-of-America/HPE-Factory-Build-Process--DevID-Software-Engineer--Quality-Analysis_1215829-2
 https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Houston-Texas-United-States-of-America/Systems-Software-Engineer-I---Graduate_1213648
+https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Engineer-Graduate_1218395-2
 https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528-2
 https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Sunnyvale-California-United-States-of-America/Systems---Software-Engineer-I-Graduate_1214972-1
 https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Sunnyvale-California-United-States-of-America/Systems-Software-Engineer-I_1215821-2
@@ -923,6 +939,7 @@ https://hpe.wd5.myworkdayjobs.com/en-US/wfmathpe/job/Cupertino-California-United
 https://hpe.wd5.myworkdayjobs.com/en-US/wfmathpe/job/Cupertino-California-United-States-of-America/Software-Engineer-2---Wireless-Access-Point-Development_1217743-1
 https://hpe.wd5.myworkdayjobs.com/en-US/wfmathpe/job/Dallas-Texas-United-States-of-America/Site-Reliability-Engineer-I---Sales-Operations_1203341
 https://hpe.wd5.myworkdayjobs.com/en-US/wfmathpe/job/Ft-Collins-Colorado-United-States-of-America/HPE-Factory-Build-Process--DevID-Software-Engineer--Quality-Analysis_1215829-1
+https://hpe.wd5.myworkdayjobs.com/en-US/wfmathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Engineer-Graduate_1218395-1
 https://hpe.wd5.myworkdayjobs.com/en-US/wfmathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528-1
 https://hpe.wd5.myworkdayjobs.com/en-US/wfmathpe/job/Sunnyvale-California-United-States-of-America/Systems-Software-Engineer-I_1215821-1
 https://humana.wd5.myworkdayjobs.com/en-US/humana_external_career_site/job/Louisville-KY/Big-Data-Software-Engineer_R-436474
@@ -987,6 +1004,7 @@ https://iqvia.wd1.myworkdayjobs.com/en-US/iqvia/job/Phoenix-AZ/MedTech-Field-Ser
 https://iqvia.wd1.myworkdayjobs.com/en-US/iqvia/job/St-Louis-MO/MedTech-Field-Service-Software-Tech-Entry-Level---Kansas-City---St-Louis_R1569837
 https://iqvia.wd1.myworkdayjobs.com/en-US/iqvia/job/Wayne-PA-Unites-States-of-America/Systems-Support-Developer_R1558224-1
 https://isu.wd1.myworkdayjobs.com/en-US/iowastatejobs/job/Ames-IA/Software-Developer-I_R20057
+https://isu.wd1.myworkdayjobs.com/en-US/iowastatejobs/job/Ames-IA/Software-Developer-I_R20304
 https://itron.wd5.myworkdayjobs.com/en-US/early_careers/job/United-States-of-America-Washington-Liberty-Lake/Software-Quality-Assurance-Engineer_JR102923
 https://itron.wd5.myworkdayjobs.com/en-US/itron/job/United-States-of-America-Washington-Liberty-Lake/Software-Quality-Assurance-Engineer_JR102923-1
 https://jabil.wd5.myworkdayjobs.com/en-US/jabil_careers/job/Austin-TX/Software-Test-Development-Engineer_J2469613
@@ -1050,6 +1068,7 @@ https://job-boards.greenhouse.io/credigysolutionsinc/jobs/4750895005
 https://job-boards.greenhouse.io/darkwolfsolutions/jobs/7886153003
 https://job-boards.greenhouse.io/datacor/jobs/5257433007
 https://job-boards.greenhouse.io/devtechnology/jobs/8958794002
+https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003
 https://job-boards.greenhouse.io/dvtrading/jobs/4719126005
 https://job-boards.greenhouse.io/edmentum/jobs/6255572004
 https://job-boards.greenhouse.io/engine/jobs/8046374003
@@ -1071,6 +1090,7 @@ https://job-boards.greenhouse.io/gelbergroup/jobs/4724799006
 https://job-boards.greenhouse.io/generalmatter/jobs/5375987008
 https://job-boards.greenhouse.io/geotab/jobs/5453858008
 https://job-boards.greenhouse.io/getbuilt/jobs/4749545005
+https://job-boards.greenhouse.io/getbuilt/jobs/4761399005
 https://job-boards.greenhouse.io/gleanwork/jobs/4748567005
 https://job-boards.greenhouse.io/graphcore-early-careers/jobs/8842205002
 https://job-boards.greenhouse.io/graphcore/jobs/8841995002
@@ -1291,8 +1311,12 @@ https://jobs.ashbyhq.com/koahlabs/197c931d-3cda-44b3-b26b-470976730808
 https://jobs.ashbyhq.com/lightfield/fc93a467-773d-4805-b342-bf470950732d
 https://jobs.ashbyhq.com/lumos/37ecfa5a-f047-4b70-a29b-79cc885df706
 https://jobs.ashbyhq.com/lumos/52e98603-8302-4bf1-9bdb-6ab829c8e701
+https://jobs.ashbyhq.com/machinacognita/731cc93c-855f-4063-8aaa-ac25d3a0d12d
 https://jobs.ashbyhq.com/machinacognita/aecc82b1-2c7a-4bf8-b999-666646bfc0b5
+https://jobs.ashbyhq.com/machinacognita/b4cce243-31a6-425e-9bda-abe650630e24
+https://jobs.ashbyhq.com/machinacognita/cc6c1d20-11a1-4142-b8c2-1b513b7119e6
 https://jobs.ashbyhq.com/machinacognita/efe36c55-85ad-45f2-af02-3d0c029d8f97
+https://jobs.ashbyhq.com/machinacognita/f34f48b7-9890-4426-878f-5ee92e8dc119
 https://jobs.ashbyhq.com/machinacognita/f57f918b-bf81-43c0-b57d-bc113f02796c
 https://jobs.ashbyhq.com/madhive/b95e6485-c017-49a0-a966-61f68404279c
 https://jobs.ashbyhq.com/maximor/67d0c7d0-fddb-4b8d-aed8-0647337a988e
@@ -1424,6 +1448,7 @@ https://jobs.lever.co/hive/4947a174-d218-4c83-be26-89b1e889dc16
 https://jobs.lever.co/hive/55154d4d-bd3e-4f83-9ec3-982da1e8da42
 https://jobs.lever.co/hive/818e2024-c973-4cf7-84fd-7b14bd3a24f8
 https://jobs.lever.co/hive/a9c1f9f1-1f12-4aed-83b5-640c697c9155
+https://jobs.lever.co/ion/3ce4e48e-ad33-4492-8109-25b34f34ee41
 https://jobs.lever.co/kobie/49fffdfe-ea35-43c7-b718-2005452b8e75
 https://jobs.lever.co/nationaljournal/b3f4c087-bc7a-4d8c-80a8-dc481b8d0a48
 https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7
@@ -1663,6 +1688,9 @@ https://lockheedmartin.eightfold.ai/careers/job/996478132136
 https://lockheedmartin.eightfold.ai/careers/job/996478257782
 https://lockheedmartin.eightfold.ai/careers/job/996478279706
 https://lockheedmartin.eightfold.ai/careers/job/996478285876
+https://lockheedmartin.eightfold.ai/careers/job/996478336271
+https://lockheedmartin.eightfold.ai/careers/job/996478337196
+https://lockheedmartin.eightfold.ai/careers/job/996478337549
 https://logan-a-c-heat-services-b29ac6f9712d.breezy.hr/p/dcaae58041cb-junior-business-systems-automation-developer
 https://lplfinancial.wd1.myworkdayjobs.com/en-US/university/job/Fort-MillCharlotte/New-Grad-2027---Software-Engineering_R-052475
 https://lthc.wd1.myworkdayjobs.com/en-US/cdphpcareers/job/Rochester/Salesforce-Developer_JR103956-3
@@ -1714,6 +1742,7 @@ https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Plantation-FL/
 https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Schaumburg-IL/Business-Applications-Developer_R70761
 https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Schaumburg-IL/Software-Engineer-II_R68953
 https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Schaumburg-IL/Software-Engineer_R69235
+https://ms.wd5.myworkdayjobs.com/en-US/external/job/Alpharetta-Georgia-United-States-of-America/Associate--Software-Engineer_JR037440
 https://ms.wd5.myworkdayjobs.com/en-US/external/job/New-York-New-York-United-States-of-America/Fixed-Income-Division---Associate--Public-Finance-Quantitative-Developer---Strategist--New-York-_JR042586
 https://ms.wd5.myworkdayjobs.com/en-US/private/job/New-York-New-York-United-States-of-America/Consultant-Conversion---Developer---Associate_PT-JR047167
 https://mtb.wd5.myworkdayjobs.com/en-US/mtb/job/Buffalo-NY/Software-Engineer---Liquidity-Reporting_R90364
@@ -1728,6 +1757,7 @@ https://ncr.wd1.myworkdayjobs.com/en-US/ext_us/job/ATLANTA-GA-USA/Software-Engin
 https://ncr.wd1.myworkdayjobs.com/en-US/ext_us/job/ATLANTA-GA-USA/System-Software-Developer_R0158798
 https://ncr.wd1.myworkdayjobs.com/en-US/ext_us/job/ATLANTA-GA-USA/System-Software-Developer_R0158799-2
 https://ncratleos.wd1.myworkdayjobs.com/en-US/ext_atleos_us/job/ATLANTA-GA-USA/Associate-QA-Test-Engineer---ATM-Software---Hardwar_R1154951-2
+https://neboagency.applytojob.com/apply/oQXkB2Hsrw/EntryLevel-Full-Stack-Engineering-or-Externship
 https://newchartertech.wd12.myworkdayjobs.com/en-US/newchartertechnologies/job/BizTech-NC---Mooresville/Junior-Software-QA-Tester_JR0914-2
 https://nexxis-solutions.breezy.hr/p/132672b21bad-devops-cloud-engineer-general-application-clearance-required
 https://nfocussolutions.applytojob.com/apply/zQW3V3Huuw/Web-Content-Developer
@@ -1736,6 +1766,7 @@ https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/Unite
 https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Alabama-Huntsville/Associate-Software-Engineer--BM-SRM---26-464-_R10257823
 https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Alabama-Huntsville/XMLNAME-2027-Associate-Software-Engineer---Bellevue--NE-_R10258366
 https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Alabama-Huntsville/XMLNAME-2027-Associate-Software-Engineer---Software-Engineer---Huntsville-AL_R10257986
+https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Alabama-Huntsville/XMLNAME-2027-Associate-Software-Systems-Engineer---Software-Systems-Engineer---Huntsville-AL_R10263338
 https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Arizona-Chandler/Calling-all-Embedded-Software-Engineers-_R10253219
 https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-California-Azusa/XMLNAME-2027-Associate-Software-Engineer---Azusa-CA_R10257890
 https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-California-Manhattan-Beach/Configurable-On-Board-Router--COR--Team---Software-Engineer--AHT-_R10247177
@@ -1773,6 +1804,7 @@ https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/Unite
 https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Virginia-Dulles/XMLNAME-2027-Software-Engineer-Dulles-VA_R10256306
 https://niagarawater.wd5.myworkdayjobs.com/en-US/niagara/job/Corp-Main---Diamond-Bar-CA/IT-Developer-I---SharePoint-Office-365_R57476
 https://nidec.wd1.myworkdayjobs.com/en-US/nidec/job/North-AmericaUSAMissouriSt-Louis---WPE-MO/Software-Engineer-I_R0016664
+https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97294
 https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97300
 https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/Software-Engineer-I_R-98392
 https://nordstrom.wd501.myworkdayjobs.com/en-US/nordstrom_careers/job/Seattle-WA/Engineer-1--iOS--Hybrid---Seattle--WA-_R-895887
@@ -1856,12 +1888,17 @@ https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---MD-Field-Location/So
 https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---MD-Field-Location/Software-Developer_R189257
 https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---Remote-Any-Location/Associate-Software-Engineer_R188926-1
 https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---VA-Chantilly/DevOps-Engineer_R188937
+https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Austin-Texas-United-States-of-America/Software-Engineer---Android_R0139259
 https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Austin-Texas-United-States-of-America/Software-Engineer--Backend-Python_R0139311
 https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Austin-Texas-United-States-of-America/Software-Engineer--Backend-Python_R0139314
+https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Software-Engineer---Android_R0139266
+https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Software-Engineer--Backend-Python_R0139265
+https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Software-Engineer_R0139261-1
 https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer---Android_R0138333
 https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer--Cloud-Infrastructure-and-DevOps_R0136963-1
 https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer_R0137491-1
 https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer_R0138295-1
+https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer_R0139260
 https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Scottsdale-Arizona-United-States-of-America/Software-Engineer_R0138924
 https://paystand.com/job-listing/?gh_jid=8208550003
 https://percival-engineering.breezy.hr/p/e9efea275c8f-cyber-cno-software-developer
@@ -2135,6 +2172,7 @@ https://wf.wd1.myworkdayjobs.com/en-US/wellsfargojobs/job/SAINT-CLOUD-MN/Persona
 https://wgu.wd5.myworkdayjobs.com/en-US/external/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026548
 https://wgu.wd5.myworkdayjobs.com/en-US/external/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026778
 https://wgu.wd5.myworkdayjobs.com/en-US/external/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026780
+https://wgu.wd5.myworkdayjobs.com/en-US/external/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026835
 https://wgu.wd5.myworkdayjobs.com/en-US/external/job/Salt-Lake-City-UT/Software-Engineer-II-Academy_JR-026207
 https://wgu.wd5.myworkdayjobs.com/en-US/external/job/Salt-Lake-City-UT/Software-Engineer-II-Full-Stack--Java-Nodejs-Angular-_JR-026126
 https://wgu.wd5.myworkdayjobs.com/en-US/external/job/Salt-Lake-City-UT/Software-Engineer-II_JR-025985
@@ -2342,7 +2380,9 @@ https://www.amazon.jobs/jobs/10620098/apply
 https://www.amazon.jobs/jobs/10620423/apply
 https://www.amazon.jobs/jobs/10620449/apply
 https://www.amazon.jobs/jobs/10620454/apply
+https://www.amazon.jobs/jobs/10620933/apply
 https://www.amazon.jobs/jobs/10621291/apply
+https://www.amazon.jobs/jobs/10622682/apply
 https://www.asm.com/open-vacancies/?gh_jid=4876722101
 https://www.asm.com/open-vacancies/?gh_jid=4948195101
 https://www.asm.com/open-vacancies/?gh_jid=5019821101
@@ -2403,6 +2443,7 @@ https://www.rubrik.com/company/careers/departments/job.8351288?gh_jid=8351288
 https://www.smxtech.com/careers/?gh_jid=7812970003
 https://www.smxtech.com/careers/?gh_jid=7813061003
 https://www.smxtech.com/careers/?gh_jid=7832667003
+https://www.uber.com/global/en/careers/list/305890
 https://www.upwind.io/careers/co/us-remote/11.677/backend-engineer/all
 https://www.upwind.io/careers/co/us-remote/1F.47E/site-reliability-engineer/all
 https://www.weareroku.com/jobs/8158015?gh_jid=8158015
@@ -2562,6 +2603,8 @@ key:amazon|software dev engineer ii amz24351 3
 key:amazon|software dev engineer ii amz26314 2
 key:amazon|software dev engineer ii amz26488 2
 key:amazon|software dev engineer ii amz26511 2
+key:amazon|software dev engineer ii amz26511 3
+key:amazon|software dev engineer ii amz26517 2
 key:amazon|software dev engineer ii amz26535 2
 key:amazon|software dev engineer ii amz26546 2
 key:amazon|software dev engineer ii amz26546 3
@@ -2839,6 +2882,7 @@ key:bluecross blueshield of tennessee|software engineer
 key:bluecross blueshield of tennessee|software engineer ui
 key:bodyspec|junior developer
 key:boeing|associate flight test data processing software engineer
+key:boeing|associate or experienced software engineer developer
 key:boeing|associate software engineer
 key:boeing|associate software test engineer p 8 mission systems
 key:boeing|embedded software engineer entry level
@@ -2848,6 +2892,7 @@ key:boeing|entry level software engineer
 key:boeing|entry level software engineer developer
 key:boeing|entry level software engineer developers
 key:boeing|entry level software engineer test verification
+key:boeing|experience site reliability technical analyst
 key:boeing|mission systems ms software stores management computing sms manager
 key:boeing|real time software engineer associate or experienced
 key:boeing|software application tester
@@ -2888,6 +2933,7 @@ key:bruno|software developer ai focus
 key:bti solutions|junior full stack developer
 key:build ai|software engineer generalist
 key:built technologies|innovation software engineer 1
+key:built technologies|software engineer i internal tooling
 key:by light|software engineer i
 key:c3 ai|associate site reliability engineer site reliability engineer
 key:c3 ai|platform full stack engineer new grad 2027
@@ -3054,12 +3100,14 @@ key:datacor|software engineer
 key:datalab usa|production programmer entry level sql developer
 key:deckers brands|associate materials developer ugg apparel accessories
 key:deka research development|junior android developer
+key:dell|isg software engineer 1
 key:delta solutions strategies|junior software engineer
 key:dentsu|messaging developer
 key:dentsu|workfront fusion developer
 key:dev technology group|m365 front end developer web publisher
 key:dewberry|junior gis developer
 key:dfw international airport|associate application developer
+key:dhi group|associate software engineer
 key:dialight|software developer salesforce
 key:digital check|embedded windows systems software engineer
 key:digital hands|associate devops engineer
@@ -3101,6 +3149,7 @@ key:esri|software development engineer i agentic ai arcgis enterprise
 key:esri|software development engineer in test i sdet arcgis enterprise
 key:esri|software engineer i front end engineer for arcgis enterprise
 key:etsy|software engineer i marketplace makers
+key:everfox|software engineer i
 key:evertz|embedded software engineer pittsburgh
 key:everwise credit union|database applications developer
 key:evolve security|osoc security analyst cloud pentesting
@@ -3130,6 +3179,7 @@ key:flexcompute|cfd solver developer
 key:flexcompute|rarefied flow solver developer
 key:flexi|junior full stack software engineer
 key:fnbo|associate i cloud engineer omaha ne
+key:ford motor company|full stack software engineer
 key:ford motor company|software embedded engineering talent pipeline early career program advanced ev
 key:ford motor company|thermal firmware integration engineer early career program advanced ev
 key:forge nano|software engineer i
@@ -3187,6 +3237,7 @@ key:general dynamics mission systems|software engineer junior level for cross do
 key:general dynamics mission systems|software systems engineer
 key:general matter|software engineer new grad
 key:general motors|data engineer data software engineering and cloud platforms early career
+key:general motors|software engineer av data collection early career
 key:general motors|software engineer av hil platform and services early career
 key:general motors|software engineer data software engineering and cloud platforms early careers
 key:general motors|software verification engineer av platform early career
@@ -3224,6 +3275,7 @@ key:guidehouse|jr onestream developer
 key:guidehouse|junior developer
 key:guidehouse|technical associate application developer campus 2027
 key:guidewire|software engineer
+key:h e b|software engineer i kubernetes san antonio austin or dallas tx
 key:hamilton company|software test engineer
 key:handshake|software engineer i promotions
 key:harbour outdoor|junior shopify developer
@@ -3234,6 +3286,7 @@ key:healthpeak properties|forward deployed software engineer
 key:helios worldwide|junior front end engineer
 key:hellofresh|wms software developer operations technology
 key:hellofresh|wms software engineer operations technology
+key:hewlett packard enterprise|cloud engineer graduate
 key:hewlett packard enterprise|cloud software developer
 key:hewlett packard enterprise|hpe factory build process devid software engineer quality analysis
 key:hewlett packard enterprise|site reliability engineer i sales operations
@@ -3314,7 +3367,10 @@ key:independent software|azure cloud engineer entry level
 key:independent software|azure cloud engineer junior level
 key:inductive automation|software solutions engineer i
 key:inductive automation|software solutions engineer i hybrid
+key:inductive automation|software solutions engineer i hybrid folsom ca
+key:inductive automation|software solutions engineer i onsite columbia md
 key:inductive automation|software support supervisor hybrid
+key:inductive automation|software support supervisor hybrid folsom ca
 key:ing|devops engineer what s next
 key:inland empire health plan|developer i bi analytics
 key:inmar intelligence|software engineer
@@ -3346,6 +3402,7 @@ key:intuitive|software engineer
 key:invenergy|platform developer i business applications
 key:invesco|associate quant developer fixed income downer grove il
 key:invesco|etf quantitative developer
+key:ion group|software developer 2027 leadership development program houston
 key:ipipeline|java software developer entry level
 key:ipipeline|software development engineer emerging professionals jan 2027
 key:ipipeline|software quality engineer emerging professional jan 2027
@@ -3461,7 +3518,9 @@ key:litellm|backend llm engineer
 key:litera|associate software engineer
 key:lmi innovation|junior power bi developer
 key:lockheed martin|software engineer asc early career
+key:lockheed martin|software engineer e2
 key:lockheed martin|software engineer early career
+key:lockheed martin|software engineer ii ts sci
 key:lodestar|software engineer i ii iii simulations
 key:lodestar|software engineer i or ii state estimation prediction
 key:lodestar|software engineer localisation state estimation prediction i ii
@@ -3490,6 +3549,8 @@ key:lyft|software engineer
 key:lynker corporation|physical scientist seasonal forecast system developer
 key:m t bank|software engineer liquidity reporting
 key:m3 usa|ai software engineer remote
+key:machina cognita technologies|game developer
+key:machina cognita technologies|junior software engineer
 key:machina cognita technologies|software engineer android
 key:madhive|software engineer financial systems
 key:magna|engineer ii software test
@@ -3541,6 +3602,7 @@ key:microsoft|security operations engineer cloud security
 key:microsoft|software engineer
 key:microsoft|software engineer ctj poly
 key:microsoft|software engineer forward deployed engineer
+key:microsoft|software engineer ii ctj top secret
 key:microsoft|software engineering
 key:microsoft|software engineering coreai
 key:microsoft|software engineering ic2
@@ -3559,6 +3621,7 @@ key:modern intelligence|junior software engineer
 key:monarch investment and management group|junior applications developer
 key:monarch quantum|robotics software engineer
 key:moog|associate software engineer
+key:morgan stanley|associate software engineer
 key:morgan stanley|consultant conversion developer associate
 key:morgan stanley|fixed income division associate public finance quantitative developer strategist new york
 key:morningstar|associate software engineer central tech ai
@@ -3588,6 +3651,7 @@ key:ncr|dev ops engineer
 key:ncr|site reliability engineer
 key:ncr|software engineer ncr voyix for department and specialty retail
 key:ncr|system software developer
+key:nebo agency|entry level full stack engineering or externship
 key:nemetschek|software trainer ii
 key:neon|software engineer
 key:netic|full stack software engineer product new grad 2026 2027
@@ -3632,6 +3696,7 @@ key:northrop grumman|2027 associate software engineer san diego ca
 key:northrop grumman|2027 associate software engineer software engineer colorado springs co
 key:northrop grumman|2027 associate software engineer software engineer huntsville al
 key:northrop grumman|2027 associate software quality engineer san diego
+key:northrop grumman|2027 associate software systems engineer software systems engineer huntsville al
 key:northrop grumman|2027 converting associate embedded software engineer roy ut
 key:northrop grumman|2027 software engineer dulles va
 key:northrop grumman|2027 software engineer morrisville nc
@@ -3807,6 +3872,7 @@ key:pylon|software engineer new grad
 key:qualcomm|automation developer engineer
 key:qualcomm|dsp applications software engineer
 key:qualcomm|embedded audio software engineer
+key:qualcomm|engineer full stack platform development
 key:qualcomm|software engineer
 key:qualtrics|software development engineer i data platform
 key:qualtrics|software engineer i
@@ -4242,9 +4308,11 @@ key:two six technologies|full stack software engineer
 key:tyson foods|development engineer ii onsite full stack
 key:u haul|software developer
 key:u haul|software development test engineer sdet
+key:uber|software engineer i av labs platform
 key:ultima genomics|firmware engineer i
 key:united placement group|ai developer claude python
 key:united placement group|ai developer claude python bradenton sarasota
+key:united placement group|ai developer claude python bradenton sarasota on site
 key:united placement group|ai developer claude python on site
 key:univera healthcare|salesforce developer
 key:university of notre dame|servicenow developer professional
