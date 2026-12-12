@@ -12,6 +12,7 @@ https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/AR---Benton
 https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Bentonville-805-S-Walton-Blvd-Corp/Custom-Application-engineering-Analyst-Java-Backend-6577060_14881195
 https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Nashville-4101-Charlotte-Ave-Corp/Custom-Software-Engineer---6588434_14900001
 https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/New-York-One-Manhattan-West-Corp/Front-End-UI-Engineer---Part-Time---6592431_14906605
+https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/VA---Reston/Application-Developer-Springboot-Java-6616263_14944850
 https://accenture.wd103.myworkdayjobs.com/en-US/avanadecareers/job/Cincinnati-4th-Street-Corp/Junior-DevOps-Engineer_R00332498
 https://ace.wd5.myworkdayjobs.com/en-US/careers/job/Coppell-TX/Associate-Guidewire-PolicyCenter-Developer_JR202639168
 https://ace.wd5.myworkdayjobs.com/en-US/careers/job/Costa-Mesa-CA/Associate-Cloud-Engineer_JR202640605
@@ -638,6 +639,7 @@ https://careers.roblox.com/jobs/8325759?gh_jid=8325759
 https://careers.roblox.com/jobs/8356764?gh_jid=8356764
 https://careers.roblox.com/jobs/8386848?gh_jid=8386848
 https://careers.roblox.com/jobs/8395051?gh_jid=8395051
+https://careers.roblox.com/jobs/8402973?gh_jid=8402973
 https://careers.wolve.com/en/postings/1f33c89b-2592-498d-b45a-1b2092cf944e
 https://careers.wolve.com/en/postings/2b2e514b-4709-4897-960d-77909fe33ab8
 https://careers.wolve.com/en/postings/33228344-bcc7-4bcd-b3cb-22b60aaee82c
@@ -695,6 +697,7 @@ https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-
 https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Engineer-Data---AI-II--Full-Time----United-States_2030929
 https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Engineer-Embedded-Systems-I--Full-Time----United-States_2024231-1
 https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Engineer-Embedded-Systems-II--Full-Time----United-States_2024754
+https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Full-Time----United-States_2023935-1
 https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-II--Full-Time----United-States_2023953
 https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Engineer-II--Full-Time----United-States-CX-Engineering_2032332
 https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Engineer-II--Full-Time----United-States_2026694
@@ -1367,6 +1370,7 @@ https://jobs.ashbyhq.com/meow/0db09b6a-9ee7-4787-997c-5aace86322d1
 https://jobs.ashbyhq.com/meow/56e3b840-11a0-4e98-baca-44e8e26b5218
 https://jobs.ashbyhq.com/miter/f4567649-a0eb-445d-bd00-a0673a26ec6d
 https://jobs.ashbyhq.com/neon/ae8b72f2-3438-441d-bce6-1ee1b715e253
+https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf
 https://jobs.ashbyhq.com/netic/bab5d1e5-e31b-42f0-9cef-334b1f17fed3
 https://jobs.ashbyhq.com/netic/d9bcb6a2-0e54-4cb3-baec-43f2d74db18f
 https://jobs.ashbyhq.com/newxel/0e4cfe8f-590d-4f6c-9dbb-3dfe2f946ce4
@@ -2568,6 +2572,7 @@ key:accenture federal services|junior software developer
 key:accenture federal services|mobile tak developer
 key:accenture federal services|software engineer
 key:accenture federal services|software installation engineer
+key:accenture|application developer springboot java 6616263
 key:accenture|application engineering analyst java backend bq
 key:accenture|custom application engineering analyst java backend 6577060
 key:accenture|custom software engineer 6588434
@@ -3796,6 +3801,7 @@ key:nemetschek|software trainer ii
 key:neon|software engineer
 key:netic|full stack software engineer product new grad 2026 2027
 key:netic|software engineer agent platform new grad 2026 2027
+key:netic|software engineer product new grad
 key:new charter technologies|junior software qa tester
 key:new jersey resources|40333 associate business application developer 1503 application development
 key:new relic|software engineer iam java
@@ -4107,6 +4113,7 @@ key:roblox|software engineer engine systems
 key:roblox|software engineer foundation ai
 key:roblox|software engineer frontend economy
 key:roblox|software engineer genai platform
+key:roblox|software engineer identity and access management
 key:roblox|software engineer notifications
 key:roblox|software engineer ros
 key:roblox|software engineer ros knowledge discovery
