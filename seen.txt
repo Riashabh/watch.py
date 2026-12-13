@@ -296,6 +296,7 @@ https://boards.greenhouse.io/relativity/jobs/8834005002?gh_jid=8834005002
 https://boards.greenhouse.io/relativity/jobs/8892460002?gh_jid=8892460002
 https://boards.greenhouse.io/relativity/jobs/8949325002?gh_jid=8949325002
 https://boards.greenhouse.io/relativity/jobs/8969954002?gh_jid=8969954002
+https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002
 https://boards.greenhouse.io/spacex/jobs/8753321002?gh_jid=8753321002
 https://boards.greenhouse.io/spacex/jobs/8861900002?gh_jid=8861900002
 https://boards.greenhouse.io/spacex/jobs/8861901002?gh_jid=8861901002
@@ -624,6 +625,7 @@ https://careers.qualcomm.com/careers/job/446722230518
 https://careers.qualcomm.com/careers/job/446722333246
 https://careers.qualcomm.com/careers/job/446722445757
 https://careers.qualcomm.com/careers/job/446722449905
+https://careers.qualcomm.com/careers/job/446722648303
 https://careers.roblox.com/jobs/8072244?gh_jid=8072244
 https://careers.roblox.com/jobs/8115917?gh_jid=8115917
 https://careers.roblox.com/jobs/8123004?gh_jid=8123004
@@ -775,6 +777,7 @@ https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/
 https://engineering-appliedmedical.icims.com/jobs/15147/job
 https://engineering-appliedmedical.icims.com/jobs/15385/job
 https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/297772
+https://entrust.wd1.myworkdayjobs.com/en-US/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004509
 https://entrust.wd1.myworkdayjobs.com/en-US/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004517
 https://ercot.wd1.myworkdayjobs.com/en-US/ercot_careers/job/Austin-TX/Grid-Applications-Developer_R2334-1
 https://essc.wd501.myworkdayjobs.com/en-US/essc_careers/job/US-CA-Culver-City/Spclst-1--Vocational_R-1000002439
@@ -1079,6 +1082,7 @@ https://job-boards.greenhouse.io/affirm/jobs/8221921003
 https://job-boards.greenhouse.io/affirm/jobs/8222697003
 https://job-boards.greenhouse.io/alarmcom/jobs/8622530002
 https://job-boards.greenhouse.io/alarmcom/jobs/8923631002
+https://job-boards.greenhouse.io/alarmcom/jobs/8958980002
 https://job-boards.greenhouse.io/altentechnologyusa/jobs/5262456007
 https://job-boards.greenhouse.io/archer56/jobs/7977707003
 https://job-boards.greenhouse.io/arcinstitute/jobs/6222737004
@@ -1091,6 +1095,7 @@ https://job-boards.greenhouse.io/astranis/jobs/4705615006
 https://job-boards.greenhouse.io/astranis/jobs/4705617006
 https://job-boards.greenhouse.io/astranis/jobs/4715983006
 https://job-boards.greenhouse.io/astranis/jobs/4715985006
+https://job-boards.greenhouse.io/auldwhiteconstructors/jobs/5508790008
 https://job-boards.greenhouse.io/axon/jobs/8040053003
 https://job-boards.greenhouse.io/axontalentcommunity/jobs/8010994003
 https://job-boards.greenhouse.io/blend/jobs/6141420004
@@ -1272,6 +1277,7 @@ https://jobs-noblis.icims.com/jobs/27847/job
 https://jobs-noblis.icims.com/jobs/27910/job
 https://jobs-noblis.icims.com/jobs/27974/job
 https://jobs-noblis.icims.com/jobs/28112/job
+https://jobs-noblis.icims.com/jobs/30194/job
 https://jobs-vincir.icims.com/jobs/11799/software-engineer-i/job
 https://jobs-vincir.icims.com/jobs/11800/software-engineer-i/job
 https://jobs-vincir.icims.com/jobs/12239/software-engineer-i/job
@@ -1293,6 +1299,7 @@ https://jobs.apple.com/en-us/details/200695350-3543
 https://jobs.apple.com/en-us/details/200696147-0365
 https://jobs.apple.com/en-us/details/200696147-3956
 https://jobs.apple.com/en-us/details/200698930-3956
+https://jobs.apple.com/en-us/details/200699328-3956
 https://jobs.ashbyhq.com/1password/a492badd-a02f-4360-aa15-7ea8c6e2c85e
 https://jobs.ashbyhq.com/Agave/73bd2c98-bf87-4eaa-aea8-35e7b6131d0e
 https://jobs.ashbyhq.com/Anori/5a86f1e2-2e30-49d7-853f-5083e8b558de
@@ -1534,6 +1541,7 @@ https://jobs.lever.co/veeva/7272b636-1a5e-4e4b-a0af-763d2951429f
 https://jobs.lever.co/veeva/7d78e2b9-7916-4d30-b1e4-3ecfb41206e2
 https://jobs.lever.co/weride/5a7cbc83-2381-482e-9d6d-e9c9d59ad63b
 https://jobs.lever.co/weride/5cde0d09-ba2d-408d-947e-4a42028cd4f7
+https://jobs.lever.co/world-view-enterprises-inc./1c81d5e6-89e8-4445-b938-c871c37d68d8
 https://jobs.lever.co/zoox/46c23963-2be1-4037-8f1a-ce87bdccde6d
 https://jobs.lever.co/zoox/67982bee-811b-453b-8596-b53c13f7a78d
 https://jobs.lever.co/zoox/a1ae2adb-7f66-44fd-b72a-08ae1fa2cbe3
@@ -1630,6 +1638,7 @@ https://jobs.smartrecruiters.com/WJCompany/744000149398129-jr-ai-developer-bilin
 https://jobs.smartrecruiters.com/Wabtec/3743990014655406-embedded-software-engineer-ii?oga=true
 https://jobs.smartrecruiters.com/Wavestone1/744000160277010-ai-full-stack-engineer?oga=true
 https://jobs.smartrecruiters.com/WellmarkInc/744000153843930-software-engineer-member-experience-delivery-?oga=true
+https://jobs.smartrecruiters.com/WellmarkInc/744000166789739-associate-enterprise-cloud-engineer-open-to-hiring-at-the-enterprise-cloud-engineer-1-level-?oga=true
 https://jobs.smartrecruiters.com/WesternDigital/744000138717897-software-engineer?oga=true
 https://jobs.smartrecruiters.com/WesternDigital/744000142878952-software-engineer-apps-?oga=true
 https://jobs.smartrecruiters.com/WesternDigital/744000160973301-software-engineer?oga=true
@@ -1966,6 +1975,7 @@ https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Austin-Texas-United-States-o
 https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Software-Engineer---Android_R0139266
 https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Software-Engineer--Backend-Python_R0139265
 https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Software-Engineer_R0139261-1
+https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Backend-Engineer--Fraud-Protection_R0139331
 https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer---Android_R0138333
 https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer--Cloud-Infrastructure-and-DevOps_R0136963-1
 https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer_R0137491-1
@@ -2042,6 +2052,7 @@ https://relx.wd3.myworkdayjobs.com/en-US/risksolutions/job/Boca-Raton-FL/Tech-Ac
 https://relx.wd3.myworkdayjobs.com/en-US/risksolutions/job/Home-based-Georgia/Site-Reliability-Engineer-II_R114365
 https://remitly.wd5.myworkdayjobs.com/en-US/remitly_careers/job/Arlington-Virginia-United-States/Fullstack-Software-Development-Engineer-I--Card_R_106624
 https://resmed.wd3.myworkdayjobs.com/en-US/resmed_external_careers/job/San-Diego-CA-United-States/Associate-Android-Developer_JR_053888-1
+https://ringcentral.wd1.myworkdayjobs.com/en-US/ringcentral_careers/job/Belmont-California/Software-Engineer--Full-Time--Multiple-Openings-_R078903
 https://rit.wd12.myworkdayjobs.com/en-US/careers/job/Rochester-NY/NTID-Junior-Full-Stack-Engineer_JR103497
 https://rlicorp.wd1.myworkdayjobs.com/en-US/rli_corp_careers/job/Peoria-IL/Associate-Software-Engineer--Net----Peoria--IL-or-Tempe--AZ_R1864
 https://roblevinelaw.applytojob.com/apply/WCpDLKx1Dn/PI-Front-End-Manager
@@ -2084,8 +2095,10 @@ https://silabs.wd1.myworkdayjobs.com/en-US/siliconlabscareers/job/Austin/Softwar
 https://simisinc.applytojob.com/apply/s6iMOEGK1D/Junior-Software-Developer-Modeling-Simulation
 https://snapchat.wd1.myworkdayjobs.com/en-US/referral19/job/Bellevue-Washington/Software-Engineer--Level-3_R0044231-1
 https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Los-Angeles-California/Software-Engineer--Android--Level-4_Q426SWEA2-2
+https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Los-Angeles-California/Software-Engineer--Augmented-Reality--Level-3_R0047766-1
 https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/San-Diego-California/Embedded-Software-Engineer--Camera--Level-3_R0047694-1
 https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Los-Angeles-California/Software-Engineer--Android--Level-4_Q426SWEA2
+https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Los-Angeles-California/Software-Engineer--Augmented-Reality--Level-3_R0047766
 https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Los-Angeles-California/Software-Engineer--Backend--Level-4_Q326SWEB2
 https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/San-Diego-California/Embedded-Software-Engineer--Camera--Level-3_R0047694
 https://snapfinance.wd1.myworkdayjobs.com/en-US/snap_external_careers/job/Arizona/Software-Engineer-I_R-2796
@@ -2202,6 +2215,8 @@ https://valnettech.applytojob.com/apply/0sSgCuGxOr/Android-Police-News-Writer
 https://valnettech.applytojob.com/apply/EgkFwberb4/Android-Police-News-Writer
 https://valnettech.applytojob.com/apply/HMiEfy9umA/Android-Police-News-Writer
 https://valnettech.applytojob.com/apply/Vqo9ObxCuS/Android-Police-News-Writer
+https://valnettech.applytojob.com/apply/XEOdmTQ9LW/Android-Police-News-Writer
+https://valnettech.applytojob.com/apply/Xs4TlTT7vx/Android-Police-News-Editor
 https://valnettech.applytojob.com/apply/mxhbGuFUR7/Howto-Geek-Tech-Writer-Windows-PC-Hardware-Software-Linux
 https://valnettech.applytojob.com/apply/p4SmFlWOBQ/Android-Police-News-Editor
 https://valnettech.applytojob.com/apply/rbDKNQpYgl/Android-Police-News-Writer
@@ -2472,8 +2487,11 @@ https://www.amazon.jobs/jobs/10623401/apply
 https://www.amazon.jobs/jobs/10623412/apply
 https://www.amazon.jobs/jobs/10623945/apply
 https://www.amazon.jobs/jobs/10624411/apply
+https://www.amazon.jobs/jobs/10624553/apply
 https://www.amazon.jobs/jobs/10624863/apply
 https://www.amazon.jobs/jobs/10624864/apply
+https://www.amazon.jobs/jobs/10624933/apply
+https://www.amazon.jobs/jobs/10624937/apply
 https://www.amazon.jobs/jobs/10625889/apply
 https://www.asm.com/open-vacancies/?gh_jid=4876722101
 https://www.asm.com/open-vacancies/?gh_jid=4948195101
@@ -2487,6 +2505,11 @@ https://www.comeet.com/jobs/pinnaclehomecare/1B.00E/st_-cloud-physical-therapist
 https://www.comeet.com/jobs/vastdata/43.001/top-graduate-software-engineer----v-force---rtp/F1.261
 https://www.comeet.com/jobs/vastdata/43.001/top-graduate-software-engineer---v-force---new-york/B7.765
 https://www.digitalhands.com/careers?gh_jid=5283173007
+https://www.digitalocean.com/careers/position/apply/?gh_jid=8351045
+https://www.digitalocean.com/careers/position/apply/?gh_jid=8351046
+https://www.digitalocean.com/careers/position/apply/?gh_jid=8351047
+https://www.digitalocean.com/careers/position/apply/?gh_jid=8351048
+https://www.digitalocean.com/careers/position/apply/?gh_jid=8351049
 https://www.equipmentshare.com/careers/openings/?gh_jid=8319404
 https://www.esri.com/careers/5173239007?gh_jid=5173239007
 https://www.esri.com/careers/5186832007?gh_jid=5186832007
@@ -2619,6 +2642,7 @@ key:akuna capital|junior quantitative developer strategist
 key:akuna capital|software engineer entry level c
 key:akuna capital|software engineer entry level python
 key:alarm com|embedded software engineer i
+key:alarm com|software engineer
 key:alarm com|software rotation program associate
 key:alation|ux software engineer i contractor
 key:all lines technology|application developer
@@ -2660,6 +2684,7 @@ key:amazon|front end engineer iam console team
 key:amazon|front end engineer ii amazon connect contact control panel
 key:amazon|front end engineer ii amazon leo
 key:amazon|front end engineer ii amplify console
+key:amazon|front end engineer ii amz10587263
 key:amazon|front end engineer ii amz10590895
 key:amazon|front end engineer ii aws agentic workspaces workspaces admin and builder cx
 key:amazon|front end engineer ii aws solutions
@@ -2722,6 +2747,7 @@ key:amazon|software dev engineer ii amz26886 3
 key:amazon|software dev engineer ii amz27165 1
 key:amazon|software dev engineer ii amz27165 2
 key:amazon|software dev engineer ii amz27166 1
+key:amazon|software dev engineer ii amz27370 1
 key:amazon|software dev engineer ii amz27373 1
 key:amazon|software dev engineer ii amz27373 2
 key:amazon|software dev engineer ii amz27480 1
@@ -2760,6 +2786,7 @@ key:amazon|software dev engineer iii amz10593774
 key:amazon|software dev engineer iii amz10593775
 key:amazon|software dev engineer iii amz10593794
 key:amazon|software dev engineer iii amz10593798
+key:amazon|software dev engineer iii amz10618419 api gateway workflows team
 key:amazon|software dev engineer in test amazon leo payload
 key:amazon|software development engineer
 key:amazon|software development engineer amazon connect
@@ -2855,6 +2882,7 @@ key:apple|cellular power optimization software engineer wireless technologies ec
 key:apple|frontend engineer ee p is t early career
 key:apple|graphics software content engineer
 key:apple|site reliability engineer apple data platform adp
+key:apple|software developer ai development workflows
 key:apple|software developer in test core i o
 key:apple|software engineer apple ads
 key:apple|software engineer ase commerce engineering
@@ -2918,6 +2946,7 @@ key:astranis space technologies|software developer network software associate wi
 key:astrolab|full stack developer all levels
 key:at t|ai native software engineer analyst full stack python
 key:atlas ai|junior front end engineer net react blazor tailwind css
+key:auld white constructors|software developer
 key:aurelian|software engineer new grad
 key:aurora innovation|developer support engineer i
 key:aurora innovation|software engineer customer experience
@@ -3235,6 +3264,7 @@ key:dialight|software developer salesforce
 key:digital check|embedded windows systems software engineer
 key:digital hands|associate devops engineer
 key:digitalcm|associate apple software developer
+key:digitalocean|associate cloud support engineer
 key:direct supply|mobile software engineer
 key:direct supply|software engineer
 key:diversified services network|1121223 embedded software engineer entry level role
@@ -3804,6 +3834,7 @@ key:netic|software engineer agent platform new grad 2026 2027
 key:netic|software engineer product new grad
 key:new charter technologies|junior software qa tester
 key:new jersey resources|40333 associate business application developer 1503 application development
+key:new jersey resources|associate business application developer
 key:new relic|software engineer iam java
 key:newxel|full stack developer nxj 215
 key:nexxis solutions|devops cloud engineer general application clearance required
@@ -3813,6 +3844,7 @@ key:nidec|software engineer i
 key:nightwing|dev ops engineer
 key:nightwing|software developer
 key:nike|software engineer i
+key:noblis|air force a10 software developers engineers apacs multiple levels
 key:noblis|net software developer full stack multiple levels
 key:noblis|software developer multiple levels
 key:noblis|software developer multiple levels cleared
@@ -3964,6 +3996,7 @@ key:pathai|software engineer i fullstack
 key:pathstone|placement career services developer
 key:pathward|software engineer i req 1330
 key:paychex|software engineer ii net developer
+key:paypal|backend engineer fraud protection
 key:paypal|software engineer
 key:paypal|software engineer android
 key:paypal|software engineer backend python
@@ -4022,6 +4055,7 @@ key:pwc|forward deployed software engineer palantir foundry experienced associat
 key:pwc|google cloud engineer experienced associate
 key:pylon|software engineer new grad
 key:qualcomm|automation developer engineer
+key:qualcomm|cad software engineer
 key:qualcomm|dsp applications software engineer
 key:qualcomm|embedded audio software engineer
 key:qualcomm|engineer full stack platform development
@@ -4093,6 +4127,7 @@ key:replit|software engineer new grad 2027
 key:resmed|associate android developer
 key:reyes beverage group|developer ibm iseries rpg
 key:ring power|net developer
+key:ringcentral|software engineer full time multiple openings
 key:riva solutions|devops security engineer
 key:riverdale country school|software solutions engineer
 key:riverside research institute|jr software engineer
@@ -4239,6 +4274,7 @@ key:snap finance|backend engineer
 key:snap finance|software engineer applied ai
 key:snap|embedded software engineer camera level 3
 key:snap|software engineer android level 4
+key:snap|software engineer augmented reality level 3
 key:snap|software engineer backend level 4
 key:snap|software engineer level 3
 key:snowflake|software engineer customer experience engineering
@@ -4281,6 +4317,7 @@ key:spacex|full stack software engineer internal platforms
 key:spacex|full stack software engineer starlink
 key:spacex|gnc software engineer starship
 key:spacex|new graduate engineer aerospace software starfall
+key:spacex|new graduate software engineer starshield
 key:spacex|rf front end module design engineer rfic engineering
 key:spacex|rf software engineer starshield
 key:spacex|site reliability engineer infrastructure virtualization compute
@@ -4554,6 +4591,7 @@ key:wealth com|associate software engineer
 key:webai|jr devops engineer
 key:webai|jr software developer
 key:webmd|associate ai software engineer
+key:wellmark|associate enterprise cloud engineer open to hiring at the enterprise cloud engineer 1 level
 key:wellmark|software engineer member experience delivery
 key:wells fargo|personal banker saint cloud mn
 key:wells fargo|personal banker st cloud mn
@@ -4583,6 +4621,7 @@ key:wolverine trading|new grad c software engineer
 key:wonderbotz|junior software engineer
 key:wonder|associate software engineer robotics
 key:woongjin|jr ai developer bilingual korean english
+key:world view enterprises|software engineer i entry level
 key:wwex group|software engineer
 key:xai|software engineer linux kernel
 key:xfinity|entry level c software engineer reston va onsite 2x week freewheel
