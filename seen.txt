@@ -145,6 +145,7 @@ https://apply.workable.com/raydar/j/42B1BE506E/
 https://apply.workable.com/raydar/j/5DB8D39F32/
 https://apply.workable.com/raydar/j/6C94A87668/
 https://apply.workable.com/raydar/j/72755BCC39/
+https://apply.workable.com/raydar/j/8E414F3150/
 https://apply.workable.com/raydar/j/A0AFB9A766/
 https://apply.workable.com/raydar/j/C7935C65FF/
 https://apply.workable.com/raydar/j/D59360D979/
@@ -1590,6 +1591,7 @@ https://jobs.lever.co/hive/55154d4d-bd3e-4f83-9ec3-982da1e8da42
 https://jobs.lever.co/hive/818e2024-c973-4cf7-84fd-7b14bd3a24f8
 https://jobs.lever.co/hive/a9c1f9f1-1f12-4aed-83b5-640c697c9155
 https://jobs.lever.co/ion/3ce4e48e-ad33-4492-8109-25b34f34ee41
+https://jobs.lever.co/ion/50fd812c-dded-459b-925a-d10c7eeb0a98
 https://jobs.lever.co/kobie/49fffdfe-ea35-43c7-b718-2005452b8e75
 https://jobs.lever.co/multiplylabs/09a94738-a6cc-443a-82c3-b878d0e1d198
 https://jobs.lever.co/nationaljournal/b3f4c087-bc7a-4d8c-80a8-dc481b8d0a48
@@ -3798,6 +3800,7 @@ key:invenergy|platform developer i business applications
 key:invesco|associate quant developer fixed income downer grove il
 key:invesco|etf quantitative developer
 key:ion group|software developer 2027 leadership development program houston
+key:ion group|software developer 2027 leadership development program uniondale
 key:ipipeline|java software developer entry level
 key:ipipeline|software development engineer emerging professionals jan 2027
 key:ipipeline|software quality engineer emerging professional jan 2027
