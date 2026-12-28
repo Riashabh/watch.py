@@ -844,6 +844,7 @@ https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/
 https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73257
 https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73527
 https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75060
+https://elevancehealth.wd1.myworkdayjobs.com/en-US/ant/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Software-Engineer_JR213466
 https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/255686
 https://engineering-appliedmedical.icims.com/jobs/15147/job
 https://engineering-appliedmedical.icims.com/jobs/15385/job
@@ -936,6 +937,7 @@ https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-AZ-TUCSO
 https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Software-Engineer-I--Onsite-_01879432
 https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Software-Engineer-I_01861317-1
 https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-E01--2000-E-El-Segundo-Blvd--BLDG-E01/Embedded-Software-Security-Engineer-I_01884615
+https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-E01--2000-E-El-Segundo-Blvd--BLDG-E01/Software-Engineer--II---Onsite--El-Segundo-_01877034
 https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-E01--2000-E-El-Segundo-Blvd--BLDG-E01/Software-Security-Engineer-I_01885443
 https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-R01--2000-E-Imperial-Hwy--BLDG-R01/Embedded-Security-Software-Engineer--Onsite-_01881362
 https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-R01--2000-E-Imperial-Hwy--BLDG-R01/Embedded-Security-Software-Engineer-I--Onsite-_01881355
@@ -1721,6 +1723,7 @@ https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990015903766-c
 https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990016774675-salesforce-developer-office-of-the-assessor-recorder-1042-?oga=true
 https://jobs.smartrecruiters.com/CityofPhiladelphia/744000146469759-junior-cloud-engineer?oga=true
 https://jobs.smartrecruiters.com/Cricut/744000155306769-firmware-engineer?oga=true
+https://jobs.smartrecruiters.com/Experian/744000166327819-software-engineer-net?oga=true
 https://jobs.smartrecruiters.com/HardinDesign/744000149709275-web-developer-entry-level?oga=true
 https://jobs.smartrecruiters.com/HardinDesign/744000159682070-web-developer-entry-level?oga=true
 https://jobs.smartrecruiters.com/HardinDesign/744000160661857-web-developer-entry-level?oga=true
@@ -2229,12 +2232,15 @@ https://psu.wd1.myworkdayjobs.com/en-US/psu_staff/job/Reston-VA/Systems-Administ
 https://ptc.wd1.myworkdayjobs.com/en-US/ptc/job/Remote-USA/Associate-Quality-Assurance-Engineer_JR113380
 https://ptc.wd1.myworkdayjobs.com/en-US/ptc/job/Remote-USA/Cloud-Services-Ops--Associate-Engineer_JR112675-1
 https://pultegroup.wd1.myworkdayjobs.com/en-US/pgi/job/Tempe-AZ/Associate-Developer_JR9750
+https://pwc.wd3.myworkdayjobs.com/en-US/us_experienced_careers/job/FL-Tampa/Managed-Services---Oracle-Cloud-EPM---Experienced-Associate_778395WD-1
 https://pwc.wd3.myworkdayjobs.com/en-US/us_experienced_careers/job/IL-Chicago/Engineer-II--Google-Cloud_773190WD
 https://pwc.wd3.myworkdayjobs.com/en-US/us_experienced_careers/job/IL-Chicago/Engineer-II--Google-Cloud_774428WD
 https://pwc.wd3.myworkdayjobs.com/en-US/us_experienced_careers/job/IL-Chicago/Forward-Deployed-Software-Engineer-Palantir-Foundry-Experienced-Associate_763755WD
 https://pwc.wd3.myworkdayjobs.com/en-US/us_experienced_careers/job/IL-Chicago/Google-Cloud-Engineer--Experienced-Associate_773194WD
 https://pwc.wd3.myworkdayjobs.com/en-US/us_experienced_careers/job/IL-Chicago/Google-Cloud-Engineer--Experienced-Associate_774432WD
 https://pwc.wd3.myworkdayjobs.com/en-US/us_experienced_careers/job/NY-New-York/AWS-Cloud-Infrastructure-Experienced-Associate_765108WD
+https://pwc.wd3.myworkdayjobs.com/en-US/us_experienced_careers/job/NY-New-York/Tax-Innovation---Software-Engineering---Experienced-Associate_774467WD
+https://pwc.wd3.myworkdayjobs.com/en-US/us_experienced_careers/job/TX-Dallas/Tax-Innovation---DevOps---Experienced-Associate_774452WD
 https://quickenloans.wd5.myworkdayjobs.com/en-US/rocket_careers/job/Detroit-MI/Software-Engineer-I_R-083975
 https://quickenloans.wd5.myworkdayjobs.com/en-US/rocket_careers/job/Seattle-WA/Software-Developer-I_R-083083
 https://radiancetech.wd12.myworkdayjobs.com/en-US/radiance_external/job/Beavercreek-OH/Junior-Software-Engineer_HR102428
@@ -2441,6 +2447,8 @@ https://tsc.wd12.myworkdayjobs.com/en-US/tsc-careers/job/Arlington-VA/Junior-Sof
 https://tsc.wd12.myworkdayjobs.com/en-US/tsc-careers/job/Huntsville-AL/Firmware-Design-Engineer_JR2781
 https://tsc.wd12.myworkdayjobs.com/en-US/tsc-careers/job/Plymouth-MA/Software-Engineer-I_JR2890
 https://tsc.wd12.myworkdayjobs.com/en-US/tsc-careers/job/Silver-Spring-MD/Software-Engineer-I_JR2898
+https://tsc.wd12.myworkdayjobs.com/en-US/tsc-careers/job/Stafford-VA---Midway-Research-Center/Software-Engineer--C-C---Java-_JR2797
+https://tsc.wd12.myworkdayjobs.com/en-US/tsc-careers/job/Stafford-VA---Midway-Research-Center/Software-Engineer_JR2798-1
 https://tti.wd1.myworkdayjobs.com/en-US/milwaukee/job/Menomonee-Falls-WI/Software-Engineer-Agentic-AI-Automation-_R78372
 https://tti.wd1.myworkdayjobs.com/en-US/milwaukee/job/Milwaukee-WI/Design-Engineer--Front-End-Innovation_R75365
 https://ttmtech.wd5.myworkdayjobs.com/en-US/jobs/job/Syracuse-NY/Front-End-Methodizer_R18338
@@ -3679,6 +3687,7 @@ key:edgehog trading|graduate software engineer
 key:edmentum|software engineer i
 key:eide bailly|cloud engineer
 key:electric reliability council of texas|grid applications developer
+key:elevance health|software engineer
 key:empower ai|software licensing help desk specialist
 key:engine|software engineer gtm engineering
 key:engrain|junior software engineer
@@ -3710,6 +3719,7 @@ key:exadel|devops architect azure
 key:excellus bcbs|salesforce developer
 key:expedia group|software developer i
 key:expedia group|software development engineer ii
+key:experian|software engineer net
 key:extra space storage|associate software engineer
 key:f5|site reliability engineer
 key:fannie mae|jr cloud automation engineer
@@ -4541,6 +4551,9 @@ key:pwc|aws cloud infrastructure experienced associate
 key:pwc|engineer ii google cloud
 key:pwc|forward deployed software engineer palantir foundry experienced associate
 key:pwc|google cloud engineer experienced associate
+key:pwc|managed services oracle cloud epm experienced associate
+key:pwc|tax innovation devops experienced associate
+key:pwc|tax innovation software engineering experienced associate
 key:pylon|software engineer new grad
 key:qualcomm|automation developer engineer
 key:qualcomm|cad software engineer
@@ -4588,6 +4601,7 @@ key:raytheon|software engineer i e2dva p1 1
 key:raytheon|software engineer i onsite
 key:raytheon|software engineer i test
 key:raytheon|software engineer ii advanced system tools
+key:raytheon|software engineer ii onsite el segundo
 key:raytheon|software engineer new grad onsite
 key:raytheon|software platform engineer i onsite
 key:raytheon|software security engineer i
@@ -4924,6 +4938,8 @@ key:taxwell|software engineer i
 key:taylor corporation|software support specialist temporary
 key:technology service corporation|firmware design engineer
 key:technology service corporation|junior software engineer uas
+key:technology service corporation|software engineer
+key:technology service corporation|software engineer c c java
 key:technology service corporation|software engineer i
 key:teledyne|jr modeling and simulation developer
 key:teledyne|jr software engineer
