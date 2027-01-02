@@ -933,6 +933,11 @@ https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/j
 https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808240
 https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808245
 https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808419
+https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808431
+https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808523
+https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808572
+https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808573
+https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808577
 https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/84367
 https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/84983
 https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/427191
@@ -951,6 +956,8 @@ https://expedia.wd108.myworkdayjobs.com/en-US/private/job/Washington---Seattle-C
 https://external-canoncareers.icims.com/jobs/37963/technical-support-engineer---software%2c-application-support/job
 https://external-eidebailly.icims.com/jobs/10093/job
 https://extraspace.wd5.myworkdayjobs.com/en-US/ess_external/job/Salt-Lake-City-UT-United-States/Associate-Software-Engineer_R-82836
+https://fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3004087
+https://fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3004547
 https://fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4003/job/125555
 https://fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4003/job/126285
 https://fa-etqo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/705352
@@ -967,6 +974,7 @@ https://fda.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3
 https://ffive.wd5.myworkdayjobs.com/en-US/f5jobs/job/Seattle/Site-Reliability-Engineer_RP1038966
 https://firstnational.wd12.myworkdayjobs.com/en-US/fnbocareers/job/Omaha---FN-Tower/Associate-I--Cloud-Engineer--Omaha--NE-_R-20261874
 https://fis.wd5.myworkdayjobs.com/en-US/searchjobs/job/US-GA-ATL-201-STE-900/Mainframe-Software-Engineer-I--COBOL_JR0309079
+https://fis.wd5.myworkdayjobs.com/en-US/searchjobs/job/US-GA-CMH-ONE-RIVERFRONT/Mainframe-Software-Engineer-I--COBOL_JR0309079
 https://flatironssolutions.pinpointhq.com/en/postings/2b617501-cc1a-4629-8a30-bd0dced697fd
 https://flir.wd1.myworkdayjobs.com/en-US/flircareers/job/US---Huntsville-AL/Jr-Modeling-and-Simulation-Developer_REQ36569-2
 https://flir.wd1.myworkdayjobs.com/en-US/flircareers/job/US---Huntsville-AL/Jr-Software-Engineer_REQ36188
@@ -1090,6 +1098,7 @@ https://gorbel.wd501.myworkdayjobs.com/en-US/gorbelcareers/job/USA-New-York-Vict
 https://greatamerica.wd12.myworkdayjobs.com/en-US/greatamericacareers/job/Cedar-Rapids-IA/Software-Engineer-I_JR1279-1
 https://gruve.ai/careers/?gh_jid=5434249008
 https://gruve.ai/careers/?gh_jid=5496553008
+https://guggenheim.wd1.myworkdayjobs.com/en-US/guggenheim_careers/job/New-York-City-NY--US/Equity-Research-Analyst--Software_15012
 https://guidehouse.wd1.myworkdayjobs.com/en-US/external/job/US---AL-Huntsville/Financial-Management-Transformation-Developer_44628
 https://guidehouse.wd1.myworkdayjobs.com/en-US/external/job/US---IL-Chicago/Technical-Associate-Application-Developer---Campus-2027_45783
 https://guidehouse.wd1.myworkdayjobs.com/en-US/external/job/US---IL-Scott-Air-Force-Base/Junior-Developer_45430-1
@@ -2418,6 +2427,7 @@ https://rand.wd5.myworkdayjobs.com/en-US/external_career_site/job/Santa-Monica-C
 https://rbc.wd3.myworkdayjobs.com/en-US/externalprivatepostingstudents/job/Jersey-City-New-Jersey-United-States-of-America/XMLNAME-2027-Summer--Technology---Operations--Enterprise-Logging-Team--Junior-Cloud-Developer_R-0000188114
 https://recar.wd108.myworkdayjobs.com/en-US/slatecareers/job/Troy-Michigan/Engineer--Propulsion-System-Diagnostic-Software-Validation_JR101654
 https://recruiting.paylocity.com/Recruiting/Jobs/Details/3460528
+https://recruiting.paylocity.com/Recruiting/Jobs/Details/3461804
 https://recruiting.paylocity.com/Recruiting/Jobs/Details/3718543
 https://recruiting.paylocity.com/Recruiting/Jobs/Details/3831823
 https://recruiting.paylocity.com/Recruiting/Jobs/Details/4402556
@@ -2447,6 +2457,7 @@ https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754796
 https://recruiting.ultipro.com/ais1000aisi/JobBoard/b22b728d-47a6-4550-9005-01c83b9a527f/OpportunityDetail?opportunityId=3ed13abc-d6ae-41c3-ac82-08b2707c1e79
 https://recruiting.ultipro.com/hou1012houw/JobBoard/1bf12d6d-83cc-400b-8c20-2210c9595a27/OpportunityDetail?opportunityId=793f954b-488d-422e-876e-ff3b9aa73aac
 https://recruiting.ultipro.com/ida1000/JobBoard/26bbbd4e-7790-a471-7482-a40a1f3f8f25/OpportunityDetail?opportunityId=389d151c-9399-41ab-ab00-1615b71c6b9c
+https://recruiting.ultipro.com/mer1018mmic/JobBoard/1b36f9bd-51dd-d343-e324-b2b56c792814/OpportunityDetail?opportunityId=47ed54ca-64f0-4dd1-8ffd-c275f0cf58db
 https://recruiting.ultipro.com/mod1003mwa/JobBoard/8990acfc-04f3-d65f-0565-a772e1a0157b/OpportunityDetail?opportunityId=3e134d78-62b9-480d-9ab3-95d23ae6c6f5
 https://recruiting.ultipro.com/net1004/JobBoard/4854471e-f2ab-4bed-a3cd-3f7a1072bfef/OpportunityDetail?opportunityId=b418e90a-7226-45c7-ba5d-1aea2314d9f1
 https://recruiting.ultipro.com/par1035pptl/JobBoard/e104637a-c3c6-4682-96d2-d7cc2662dc13/OpportunityDetail?opportunityId=1f500b28-076a-44e0-acb0-9650b6fb3b50
@@ -2454,6 +2465,7 @@ https://recruiting.ultipro.com/pri1023pmpc/JobBoard/dfafc2d9-d71d-42e8-810a-be81
 https://recruiting.ultipro.com/usa1002usal/JobBoard/003df104-d0d0-4233-8068-07ba35aacc79/OpportunityDetail?opportunityId=1699a66a-9f61-40ed-9973-aa7b91dd0306
 https://recruiting2.ultipro.com/aud1001audv/JobBoard/b1e2129f-5d09-48e8-b7ff-4e900458d8a9/OpportunityDetail?opportunityId=bf6ce5bb-f991-46de-a0cb-50f4f9577ee9
 https://recruiting2.ultipro.com/lan1022ldtg/JobBoard/db537d2c-0865-44c5-8b39-90d0bdb6e34f/OpportunityDetail?opportunityId=5e5e68a4-88c5-4e9a-8961-c3167481f5a3
+https://recruiting2.ultipro.com/okl1003osu/JobBoard/96b3f90a-7d1b-487b-a6c4-cfb780ebffbe/OpportunityDetail?opportunityId=538b710b-6ef2-4c8d-bf79-6c75eca8a83e
 https://recruiting2.ultipro.com/rtc1000rtcin/JobBoard/f832a80b-714f-4200-9230-9191dddbfdd6/OpportunityDetail?opportunityId=906f6baa-3eee-44a9-95f6-a8be3a8e5e10
 https://recruiting2.ultipro.com/sub1000subz/JobBoard/ffaa667e-61b4-4b38-b427-2cb6982a41a3/OpportunityDetail?opportunityId=a99b6368-5c61-4af8-af84-4b84b2551628
 https://redarchsolutions.applytojob.com/apply/X7PoG03C5V/Jr-Cloud-Software-Engineer
@@ -3878,6 +3890,7 @@ key:crosscountry consulting|jr forward deployed software engineer ga
 key:crosscountry consulting|jr forward deployed software engineer pa
 key:crosscountry consulting|jr forward deployed software engineer va
 key:crowdstrike|network development engineer it cloud infrastructure
+key:crowdstrike|network development engineer it cloud infrastructure remote
 key:crowe|machine learning software engineer 1
 key:crown holdings|back end operator
 key:crusoe|software engineer i network
@@ -4140,6 +4153,7 @@ key:grit marketing|developer
 key:gruve|junior full stack developer
 key:grvty|ios savvy cno developer
 key:grvty|junior software engineer
+key:guggenheim securities|equity research analyst software
 key:guidehouse|data analyst dashboard developer
 key:guidehouse|devsecops cloud engineer
 key:guidehouse|financial management transformation developer
@@ -4517,6 +4531,7 @@ key:medtronic|software quality engineer i reliability compliance
 key:medtronic|software test engineer i
 key:meow|software engineer
 key:meow|software engineer december 2026 graduates
+key:merchants insurance group|jr sql developer
 key:mercury insurance|software engineer i
 key:mercury|software engineer ai experiences
 key:mercury|software engineer mercury command
@@ -4728,6 +4743,7 @@ key:nvidia|system software engineer new college grad 2027
 key:nvidia|systems software engineer ai and cloud new college grad 2026
 key:nvidia|systems software engineer new college grad 2026
 key:nxp semiconductors|entry level hpc linux devops engineer
+key:oak grove technologies|red team software developer
 key:obsidian security|software engineer ai security product
 key:oceancomm|embedded software engineer dsp
 key:oceaneering|robotics software engineer
@@ -4737,6 +4753,7 @@ key:octant bio|software engineer agentic discovery
 key:odyssey systems|software engineer
 key:oklahoma state government|applications developer
 key:oklahoma state government|cobol applications developer
+key:oklahoma state university foundation|salesforce developer i
 key:okx|software engineer card
 key:old mission capital|junior trading operations devops engineer
 key:old mission capital|software engineer 2027 graduate program august start
@@ -5411,6 +5428,8 @@ key:treehouse foods|application developer business applications process automati
 key:trexquant|c developer
 key:trexquant|c software engineer usa
 key:trimble|software engineer
+key:trinet|associate front end developer
+key:trinet|software engineer
 key:tritech enterprise systems|part time programmer application developer levels i ii iii
 key:triumph arcade|software engineer operations technology automation
 key:triumph arcade|software engineer operations technology automation fullstack
